@@ -1,0 +1,19 @@
+# WorkBuddy workspace data
+.workbuddy/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Excel temp files
+~$*.xlsx
+~$*.xlsm
+*.tmp
